@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>برای فرشته زندگی من ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Vazirmatn', sans-serif;
+    background:
+        radial-gradient(ellipse at top, #702d46 0%, transparent 55%),
+        linear-gradient(145deg, #160910, #2b101d, #10070d);
+    color: #f9e9df;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+/* گلبرگ‌های شناور */
+
+.petal {
+    position: fixed;
+    top: -30px;
+    color: #d99a9d;
+    opacity: .5;
+    pointer-events: none;
+    animation: fall linear infinite;
+    z-index: 0;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-30px) rotate(0deg);
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+/* کارت اصلی */
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 460px;
+    padding: 35px 27px;
+    text-align: center;
+    border: 1px solid rgba(224, 177, 139, .5);
+    border-radius: 28px;
+    background: linear-gradient(
+        145deg,
+        rgba(76, 29, 48, .88),
+        rgba(27, 10, 19, .96)
+    );
+    box-shadow:
+        0 0 60px rgba(0,0,0,.45),
+        inset 0 0 30px rgba(218,161,133,.05);
+    animation: appear 1.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.rose {
+    font-size: 55px;
+    margin-bottom: 15px;
+    animation: pulse 2.5s infinite;
+}
+
+@keyframes pulse {
+    50% { transform: scale(1.12); }
+}
+
+.small-title {
+    color: #d9ad91;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    color: #f0c6a4;
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 13px;
+}
+
+.line {
+    width: 75px;
+    height: 2px;
+    margin: 20px auto;
+    background: linear-gradient(to right, transparent, #d6a47d, transparent);
+}
+
+.message {
+    font-size: 15px;
+    line-height: 2.5;
+    color: #ead5ce;
+    font-weight: 300;
+}
+
+.highlight {
+    color: #f0bd9c;
+    font-weight: 600;
+}
+
+/* پلیر */
+
+.player {
+    margin-top: 30px;
+    padding: 22px 18px;
+    border-radius: 20px;
+    border: 1px solid rgba(223, 175, 140, .28);
+    background: rgba(10, 5, 10, .35);
+}
+
+.song-label {
+    color: #d7a98d;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.song-name {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.progress-area {
+    direction: ltr;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #d6a47d;
+    cursor: pointer;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    color: #bda39b;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.play-button {
+    width: 62px;
+    height: 62px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #f1c9a7, #c58c6d);
+    color: #321421;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(218, 164, 125, .25);
+    transition: .3s;
+}
+
+.play-button:hover {
+    transform: scale(1.1);
+}
+
+.bottom-text {
+    margin-top: 28px;
+    color: #cda28d;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.footer {
+    margin-top: 20px;
+    color: #a77d78;
+    font-size: 11px;
+}
+
+audio {
+    display: none;
+}
+
+@media(max-width: 400px) {
+    .container {
+        padding: 28px 19px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="rose">🌹</div>
+
+    <div class="small-title">A SPECIAL GIFT FOR YOU</div>
+
+    <h1>برای فرشته زندگی من</h1>
+
+    <div class="line"></div>
+
+    <div class="message">
+        مامان عزیزم... ❤️
+        <br>
+        بعضی آدم‌ها خودشون معنی عشقن،
+        <br>
+        معنی آرامش و قشنگی زندگی...
+        <br><br>
+        و برای من،
+        <br>
+        اون آدم <span class="highlight">تویی</span>.
+        <br><br>
+        ممنونم که همیشه با مهربونی‌هات
+        <br>
+        دنیام رو قشنگ‌تر می‌کنی.
+    </div>
+
+    <div class="line"></div>
+
+    <div class="player">
+
+        <div class="song-label">A SONG FOR YOU ♡</div>
+
+        <div class="song-name">این آهنگ تقدیم به تو ❤️</div>
+
+        <audio id="audio" preload="metadata">
+            <source src="music.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="progress-area">
+            <input
+                type="range"
+                id="progress"
+                value="0"
+                min="0"
+                max="100"
+            >
+
+            <div class="time">
+                <span id="current">00:00</span>
+                <span id="duration">00:00</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="play-button" id="play">▶</button>
+        </div>
+
+    </div>
+
+    <div class="bottom-text">
+        روزت مبارک مامان قشنگم
+        <br>
+        دوستت دارم، بیشتر از تمام کلمات دنیا ❤️
+    </div>
+
+    <div class="footer">
+        MADE WITH LOVE ♡
+    </div>
+
+</div>
+
+<script>
+// ساخت گلبرگ‌های متحرک
+
+for (let i = 0; i < 18; i++) {
+    const petal = document.createElement('div');
+    petal.className = 'petal';
+    petal.textContent = '✿';
+
+    petal.style.left = Math.random() * 100 + 'vw';
+    petal.style.animationDuration = (7 + Math.random() * 10) + 's';
+    petal.style.animationDelay = (Math.random() * 10) + 's';
+    petal.style.fontSize = (12 + Math.random() * 15) + 'px';
+
+    document.body.appendChild(petal);
+}
+
+// کنترل موزیک
+
+const audio = document.getElementById('audio');
+const play = document.getElementById('play');
+const progress = document.getElementById('progress');
+const current = document.getElementById('current');
+const duration = document.getElementById('duration');
+
+function formatTime(seconds) {
+    if (!Number.isFinite(seconds)) return '00:00';
+
+    const min = Math.floor(seconds / 60);
+    const sec = Math.floor(seconds % 60);
+
+    return String(min).padStart(2, '0') + ':' +
+           String(sec).padStart(2, '0');
+}
+
+play.addEventListener('click', () => {
+    if (audio.paused) {
+        audio.play().catch(() => {
+            alert('پخش آهنگ ممکن نشد. دوباره امتحان کن.');
+        });
+    } else {
+        audio.pause();
+    }
+});
+
+audio.addEventListener('play', () => {
+    play.textContent = 'Ⅱ';
+});
+
+audio.addEventListener('pause', () => {
+    play.textContent = '▶';
+});
+
+audio.addEventListener('loadedmetadata', () => {
+    duration.textContent = formatTime(audio.duration);
+});
+
+audio.addEventListener('timeupdate', () => {
+    if (Number.isFinite(audio.duration)) {
+        progress.value = (audio.currentTime / audio.duration) * 100;
+        current.textContent = formatTime(audio.currentTime);
+    }
+});
+
+progress.addEventListener('input', () => {
+    if (Number.isFinite(audio.duration)) {
+        audio.currentTime = (progress.value / 100) * audio.duration;
+    }
+});
+
+audio.addEventListener('ended', () => {
+    play.textContent = '▶';
+    progress.value = 0;
+});
+</script>
+
+</body>
+</html>
